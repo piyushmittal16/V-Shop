@@ -1,0 +1,13 @@
+.shop{
+    width: 100%;
+    min-height: 100vh;
+}
+.heading{
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    font-size: 5vmax;
+    gap: 10px;
+}
